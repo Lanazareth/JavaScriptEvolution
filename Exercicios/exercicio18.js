@@ -23,5 +23,5 @@ console.log(`Total: ${totalUnidades} unidades | R$ ${valorTotalEstoque.toFixed(2
 
 const idBuscado = 1;
 const produtoEncontrado = produtos.find((p) => p.id === idBuscado);
-console.log("\nProduto encontrado na busca:", produtoEncontrado || "Não encontrado");
+console.log(`\nProduto encontrado na busca:`, produtoEncontrado || "Não encontrado");
 
