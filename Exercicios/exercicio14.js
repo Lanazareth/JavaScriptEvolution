@@ -3,6 +3,7 @@ const readline = require("readline-sync");
 const produtos = [];
 let id = 1;
 
+
 function adicionarProduto() {
     const nome = readline.question("Digite o nome do produto: ");
     const preco = readline.questionFloat("Digite o preco do produto: ");
