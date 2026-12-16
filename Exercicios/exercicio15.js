@@ -1,5 +1,8 @@
 const readline = require("readline-sync");
+
 console.log("=== pesquisa por ID ===");
+
+
 const produtos = [];
 let id = 1;
 
