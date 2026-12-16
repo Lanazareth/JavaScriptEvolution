@@ -1,5 +1,4 @@
 const readline = require("readline-sync");
-console.log("=== cadastro de produtos ===");
 
 const produtos = [];
 let id = 1;
