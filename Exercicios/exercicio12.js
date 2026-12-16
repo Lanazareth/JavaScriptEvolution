@@ -30,10 +30,10 @@ function pesquisarProduto() {
         console.log("Produto nao encontrado.");
     }
 }
-
+    
 while (true) {
     console.log("\n=== Menu ===");
-    console.log("1. Adicionar produto");
+    console.log("1. cadastrar produto");
     console.log("2. Listar produtos");
     console.log("3. Pesquisar produto");
     console.log("0. Sair");
