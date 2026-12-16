@@ -69,21 +69,21 @@ async function main() {
     switch (opcao) {
       case '1': { 
         const nome = await rl.question('Nome do produto: ');
-        if (!validarTextoNaoVazio(nome)) {
+        if (validarTextoNaoVazio(nome)) {
           console.log(' Erro: O nome não pode ser vazio.');
           break;
         }
 
 
         const categoria = await rl.question('Categoria: ');
-        if (!validarTextoNaoVazio(categoria)) {
+        if (validarTextoNaoVazio(categoria)) {
           console.log(' Erro: A categoria não pode ser vazia.');
           break;
         }
 
 
         const precoStr = await rl.question('Preço: ');
-        if (!validarPreco(precoStr)) {
+        if (validarPreco(precoStr)) {
           console.log(' Erro: O preço deve ser numérico e maior que zero.');
           break;
         }
@@ -182,7 +182,7 @@ async function main() {
       }
 
 
-      case '5': { // Excluir produto
+      case '5': {
         const id = Number(await rl.question('Digite o ID do produto para excluir: '));
         const indice = db.produtos.findIndex(p => p.id === id);
 
@@ -200,7 +200,7 @@ async function main() {
       }
 
 
-      case '6': { // Entrada de estoque
+      case '6': { 
         const id = Number(await rl.question('ID do produto para entrada: '));
         const produto = db.produtos.find(p => p.id === id);
 
@@ -238,7 +238,7 @@ async function main() {
 
 
         const saidaStr = await rl.question('Quantidade de saída: ');
-        if (!validarInteiroPositivo(saidaStr)) {
+        if (validarInteiroPositivo(saidaStr)) {
           console.log('Erro: A saída deve ser um número inteiro maior que zero.');
           break;
         }
@@ -300,7 +300,7 @@ async function main() {
 
 
       default:
-        console.log('❌ Opção inválida. Tente novamente.');
+        console.log(' Opção inválida. Tente novamente.');
     }
   }
 
