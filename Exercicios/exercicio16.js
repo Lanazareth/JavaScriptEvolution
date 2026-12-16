@@ -1,7 +1,5 @@
 const readline = require("readline-sync");
 console.log("=== atualizar e excluir produtos ===");
-// Amplie o exercício 15 para alterar nome, preço ou quantidade e excluir pelo ID. Use a função de busca e
-// trate IDs inexistentes. O CRUD ainda funciona somente em memória.
 
 const produtos = [];
 let id = 1;
