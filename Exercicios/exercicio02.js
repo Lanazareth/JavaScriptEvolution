@@ -3,7 +3,7 @@ const readline = require("readline-sync");
 console.log("=== calculadora basica ===");
 
 const valor1 = readline.questionInt("valor 1: ");
-
+const valor2 = readline.questionInt("valor 2: ");
 
 const soma = valor1 + valor2;
 const subtracao = valor1 - valor2;
